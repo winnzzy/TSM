@@ -62,15 +62,8 @@ All variables are documented in `.env.example`:
 
 ## Seeded logins
 
-Seeded by `apps/api/prisma/seed.ts` (change passwords after first login):
 
-| Email | Password | Role |
-|---|---|---|
-| admin@transport.local | `Admin123!` | ADMIN |
-| lead.acme@transport.local | `Lead123!` | CAMPAIGN_LEAD (Acme Support) |
-| lead.beta@transport.local | `Lead123!` | CAMPAIGN_LEAD (Beta Retail) |
-| transport@transport.local | `Transport123!` | TRANSPORT |
-| management@transport.local | `Manage123!` | MANAGEMENT |
+Seeded demo accounts are created by the seed script; set your own passwords before any real use.
 
 Seed data also includes 3 campaigns (Acme Support, Beta Retail, Gamma
 Logistics), 6 zones (Ikeja-Ogba, Yaba-Surulere, Lekki-Ajah, Ikorodu,
